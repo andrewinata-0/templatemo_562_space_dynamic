@@ -1,0 +1,302 @@
+<!DOCTYPE html>
+<html lang="en">
+
+  <head>
+
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1, shrink-to-fit=no">
+    <meta name="description" content="">
+    <meta name="author" content="">
+    <link rel="preconnect" href="https://fonts.gstatic.com">
+    <link href="https://fonts.googleapis.com/css2?family=Poppins:wght@100;200;300;400;500;600;700;800;900&display=swap" rel="stylesheet">
+
+    <title>Space Dynamic - Website TIK Kelompok 15</title>
+
+    <!-- Bootstrap core CSS -->
+    <link href="vendor/bootstrap/css/bootstrap.min.css" rel="stylesheet">
+
+    <!-- Additional CSS Files -->
+    <link rel="stylesheet" href="assets/css/fontawesome.css">
+    <link rel="stylesheet" href="assets/css/templatemo-space-dynamic.css">
+    <link rel="stylesheet" href="assets/css/animated.css">
+    <link rel="stylesheet" href="assets/css/owl.css">
+
+    <style>
+      /* Small custom styles for cards & dashboard section */
+      .dashboard-card {
+        border-radius: 12px;
+        box-shadow: 0 6px 18px rgba(0,0,0,0.08);
+        padding: 18px;
+        background: #fff;
+        margin-bottom: 20px;
+      }
+      .insight-card {
+        border-radius: 10px;
+        border: 1px solid #e6e6e6;
+        padding: 14px;
+        background: #fafafa;
+        height: 100%;
+      }
+      .insight-card h5 { margin-top: 0; margin-bottom: 8px; font-weight:600; }
+      .insight-grid .col-md-6 { margin-bottom: 16px; }
+      /* make iframe responsive */
+      .pbiframe { width:100%; height:600px; border:0; border-radius:8px; }
+    </style>
+
+  </head>
+
+<body>
+
+  <!-- ***** Preloader Start ***** -->
+  <div id="js-preloader" class="js-preloader">
+    <div class="preloader-inner">
+      <span class="dot"></span>
+      <div class="dots">
+        <span></span>
+        <span></span>
+        <span></span>
+      </div>
+    </div>
+  </div>
+  <!-- ***** Preloader End ***** -->
+
+  <!-- ***** Header Area Start ***** -->
+  <header class="header-area header-sticky wow slideInDown" data-wow-duration="0.75s" data-wow-delay="0s">
+    <div class="container">
+      <div class="row">
+        <div class="col-12">
+          <nav class="main-nav">
+            <!-- ***** Logo Start ***** -->
+            <a href="index.html" class="logo">
+              <h4>Spac<span>Dyna</span></h4>
+            </a>
+            <!-- ***** Logo End ***** -->
+            <!-- ***** Menu Start ***** -->
+            <ul class="nav">
+              <li class="scroll-to-section"><a href="#top" class="active">Beranda</a></li>
+              <li class="scroll-to-section"><a href="#latar-belakang">Dashboard</a></li>
+              <li class="scroll-to-section"><a href="#analisis">Tentang Kami</a></li>
+              <li class="scroll-to-section"><a href="#services">Tentang Kami</a></li>
+            </ul>        
+            <a class='menu-trigger'>
+                <span>Menu</span>
+            </a>
+            <!-- ***** Menu End ***** -->
+          </nav>
+        </div>
+      </div>
+    </div>
+  </header>
+  <!-- ***** Header Area End ***** -->
+
+  <!-- ***** MAIN BANNER ***** -->
+  <div class="main-banner wow fadeIn" id="top" data-wow-duration="1s" data-wow-delay="0.5s">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="row">
+            <div class="col-lg-6 align-self-center">
+              <div class="left-content header-text wow fadeInLeft" data-wow-duration="1s" data-wow-delay="1s">
+                <h2>Dapatkah Web Cloud <em>Menurunkan Reject Cabai</em><span>Sebesar</span> 30%</h2>
+              </div>
+            </div>
+            <div class="col-lg-6">
+              <div class="right-image wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.5s">
+                <img src="fotocabai2.jpeg" alt="team meeting" class="profile-img">
+              </div>
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- ======= LATAR BELAKANG (dari DOCX) ======= -->
+  <section id="latar-belakang" class="about-us section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-12">
+          <div class="section-heading wow fadeInDown" data-wow-duration="1s" data-wow-delay="0.2s">
+            <h2>Latar Belakang</h2>
+            <p>
+              Penelitian ini menguji efektivitas sistem monitoring real-time untuk menurunkan reject rate cabai melalui peringatan dini dan intervensi lapangan. Hasil field trial 30 hari (200+ shipment) menunjukkan improvement rata-rata 26–28% dibanding baseline, peak performance sampai 39%, dan overall reject rate 12% (di bawah threshold industri 15%). Temuan menunjukkan sistem memberikan dampak finansial nyata (estimasi penghematan Rp50 juta/bulan) sekaligus manfaat non-finansial seperti pengurangan limbah pangan dan peningkatan reputasi. Dengan optimasi respons dan perpanjangan trial, target 30%+ improvement berpotensi tercapai.
+            </p>
+          </div>
+        </div>
+      </div>
+    </div>
+  </section>
+
+  <!-- ======= ANALISIS & DASHBOARD (Power BI embed + insight cards) ======= -->
+  <section id="analisis" class="our-portfolio section">
+    <div class="container">
+      <div class="row mb-4">
+        <div class="col-lg-12">
+          <div class="section-heading wow fadeInUp" data-wow-duration="1s" data-wow-delay="0.2s">
+            <h2>Analisis Data & Visualisasi</h2>
+        </div>
+      </div>
+
+      <!-- Dashboard card: Power BI iframe -->
+      <div class="row-justify-content-center">
+        <div class="col-lg-10">
+          <div class="dashboard-card">
+            <h4> Hasil Analisis Data dan Visualisasi </h4>
+          </div>
+        </div>
+      </div>
+
+      <!-- Insight cards (ringkasan interpretasi DOCX) -->
+      <div class="row insight-grid mt-3 justify-content-center">
+        <div class="col-md-6 col-lg-4">
+          <div class="insight-card">
+            <h5>Bagaimana Proses Monitoring Per Hari-nya?</h5>
+            <img src="grafikpenurunanreject.png" alt="team meeting" class="profile-img">
+            <p>Line chart menampilkan fluktuasi improvement harian selama periode monitoring 30 hari, dengan rentang 10% hingga 39%. Yang penting dicatat, tidak ada satupun hari dengan improvement negatif atau di bawah 10%, membuktikan sistem secara konsisten memberikan value dibandingkan operasional tanpa monitoring.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="insight-card">
+            <h5> Apakah Lingkungan Berpengaruh Terhadap Proses Monitoring </h5>
+            <img src="scatterplot.png" alt="team meeting" class="profile-img">
+            <p>Scatter plot menvisualisasikan hubungan antara suhu, kelembapan, dan reject rate untuk setiap shipment selama periode trial. Observasi utama menunjukkan efektivitas sistem sensor dan alert real-time, tanpa monitoring, kita akan mengharapkan korelasi kuat dimana suhu ekstrem berbanding lurus dengan reject rate tinggi. Dengan kata lain, lemahnya korelasi adalah bukti bahwa monitoring berhasil mencegah kerusakan sebelum terjadi.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="insight-card">
+            <h5>Pengaruh Transportasi Terhadap Reject Rate</h5>
+            <img src="rata-ratarejectrate.png" alt="team meeting" class="profile-img">
+            <p>Perbandingan reject rate di tiga jenis transportasi menunjukkan hasil yang menarik. Pickup menunjukkan reject rate terendah (11.9%), diikuti Reefer Truck (12.1%), dan Truck Box tertinggi (12.4%). Ini membuktikan bahwa sistem monitoring efektif mengkompensasi keterbatasan infrastruktur, memberikan fleksibilitas operasional untuk memilih jenis transportasi berdasarkan ketersediaan dan optimalisasi biaya tanpa significant compromise pada kualitas produk.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="insight-card">
+            <h5>Performa Sistem Peringatan</h5>
+            <img src="criticalwarning.png" alt="team meeting" class="profile-img">
+            <p>Selama 30 hari uji lapangan, sistem memproses lebih dari 2.000 peringatan dengan distribusi 39% kritis dan 36% waspada, menunjukkan pemantauan yang bersifat preventif dan reaktif. Mekanisme peringatan dini juga berperan penting, misalnya ketika suhu mendekati ambang 16°C sehingga tindakan pencegahan dapat segera dilakukan untuk menghindari kerusakan produk.</p>
+          </div>
+        </div>
+
+        <div class="col-md-6 col-lg-4">
+          <div class="insight-card">
+            <h5>Distribusi Peringatan Sistem</h5>
+            <img src="pendistribusianperingatan.png" alt="team meeting" class="profile-img">
+            <p>Distribusi ini mengindikasikan bahwa sistem mampu menangkap anomali lingkungan sejak tahap awal (Warning). Keberadaan 50% notifikasi bertipe 'Warning' merepresentasikan keberhasilan sistem dalam memberikan interval waktu bagi pengguna untuk melakukan mitigasi preventif. Mekanisme peringatan dini inilah yang secara langsung berkontribusi memangkas potensi kerusakan cabai, mendukung tercapainya penurunan tingkat reject sebesar 30%.</p>
+          </div>
+        </div>
+
+      
+  
+
+    </div>
+  </section>
+
+  <!-- (rest of original site sections: about, services, portfolio, blog, contact) -->
+  <div id="about" class="about-us section">
+    <div class="container">
+      <div class="row">
+        <div class="col-lg-4">
+          <div class="left-image wow fadeIn" data-wow-duration="1s" data-wow-delay="0.2s">
+            <img src="assets/images/about-left-image.png" alt="person graphic">
+          </div>
+        </div>
+        <div class="col-lg-8 align-self-center">
+          <div class="services">
+            <div class="row">
+              <div class="col-lg-6">
+                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.5s">
+                  <div class="icon">
+                    <img src="iconvisualisasi.avif" alt="reporting">
+                  </div>
+                  <div class="right-text">
+                    <h4>Descriptive Analysis</h4>
+                  </div>
+                </div>
+              </div>
+              <div class="col-lg-6">
+                <div class="item wow fadeIn" data-wow-duration="1s" data-wow-delay="0.7s">
+                  <div class="icon">
+                    <img src="analisis trem.avif" alt="reporting">
+                  </div>
+                  <div class="right-text">
+                    <h4>Trend Analysis</h4>
+                  </div>
+                </div>
+              </div>
+              <!-- keep the rest unchanged -->
+            </div>
+          </div>
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- (keep remaining template content as-is: services, portfolio, blog, contact, footer) -->
+  <div id="services" class="our-services section">
+    <div class="container">
+      <!-- original content -->
+      <div class="row">
+        <div class="col-lg-6 align-self-center  wow fadeInLeft" data-wow-duration="1s" data-wow-delay="0.2s">
+          <div class="left-image">
+            <img src="assets/images/services-left-image.png" alt="">
+          </div>
+        </div>
+        <div class="col-lg-6 wow fadeInRight" data-wow-duration="1s" data-wow-delay="0.2s">
+          <div class="section-heading">
+            <h2> Kesimpulan </h2>
+            <p>Hasil analisis menunjukkan bahwa sistem pemantauan berjalan efektif dan andal dalam mendeteksi serta menangani potensi risiko operasional. Dengan lebih dari 2.000 peringatan yang diproses, respons tim tercatat cepat dan konsisten, dibuktikan oleh waktu tanggap rata-rata 62 menit. Pola aktivitas harian yang stabil memperlihatkan bahwa sistem beroperasi secara berkelanjutan tanpa jeda pemantauan. Selain itu, mekanisme peringatan dini terbukti mampu mencegah kondisi lingkungan mencapai ambang yang berpotensi merusak produk. Secara keseluruhan, sistem mampu meningkatkan ketepatan respons, menjaga kualitas operasional, serta memperkuat kapabilitas deteksi dini secara signifikan.</p>
+          </div>
+          <!-- ... -->
+        </div>
+      </div>
+    </div>
+  </div>
+
+  <!-- rest of template content (portfolio, blog, contact, footer) kept unchanged for brevity -->
+  <footer>
+    <div style="display: flex; justify-content: space-between; align-items: center; padding: 30px; background-color: #ddd;">
+
+    <div style="text-align: left;">
+        <h2 style="margin: 0;">SPACDYNA</h2>
+    </div>
+
+    <div style="text-align: left;"> 
+        <h3 style="margin: 0 0 10px 0;">Kelompok 7</h3>
+        
+        <div style="line-height: 2.5;">
+            Andre Winata - F3401241099<br>
+            M Ramzi Syukran - F3401241093<br>
+            Ahmad Naufal Pasya - F3401241136
+        </div>
+    </div>
+
+</div>
+
+
+  </footer>
+
+  <!-- Scripts (keep existing) -->
+  <script src="vendor/jquery/jquery.min.js"></script>
+  <script src="vendor/bootstrap/js/bootstrap.bundle.min.js"></script>
+  <script src="assets/js/owl-carousel.js"></script>
+  <script src="assets/js/animation.js"></script>
+  <script src="assets/js/imagesloaded.js"></script>
+  <script src="assets/js/templatemo-custom.js"></script>
+
+  <!-- Small custom JS for smooth scroll & simple reveal (non-intrusive) -->
+  <script>
+    // Smooth scroll for internal links
+    document.querySelectorAll('a[href^="#"]').forEach(anchor => {
+      anchor.addEventListener('click', function(e) {
+        e.preventDefault();
+        var target = document.querySelector(this.getAttribute('href'));
+        if (target) target.scrollIntoView({ behavior: 'smooth', block: 'start' });
+      });
+    });
+  </script>
+
+</body>
+</html>
